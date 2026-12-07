@@ -5,9 +5,10 @@
   "assessment": "CA4 | Python Application Project and Viva Voce (20 Marks)",
   "student_name": "Mis-ab Muhammed Unais",
   "work_mode": "Individual",
+  "github_url": "https://github.com/misab1204/boutique-tailoring-billing-app",
   "current_phase": "Phase 4 — Final Report Submission",
   "status": "completed",
-  "last_updated": "2026-12-07T22:20:00+04:00",
+  "last_updated": "2026-12-07T23:13:00+04:00",
   "deliverables": {
     "phase_1": {
       "title": "Problem and Requirements",
@@ -53,7 +54,7 @@
         "requirements.txt",
         ".gitignore"
       ],
-      "notes": "Synced notebook Markdown cells to match actual implementation, executed 9/9 automated tests plus piped CLI tests (test_log.md), captured real labelled Gradio screenshots (error recovery, saved T-101, and post-restart reload), built 13-page SIU-styled Final Report DOCX & PDF reflecting all Phase 1->Final changes, created GitHub companion files, and initialized 4-commit local git history."
+      "notes": "Synced notebook Markdown cells to match actual implementation, executed 9/9 automated tests plus piped CLI tests (test_log.md), captured real labelled Gradio screenshots (error recovery, saved T-101, and post-restart reload), built 13-page SIU-styled Final Report DOCX & PDF with live GitHub URL (https://github.com/misab1204/boutique-tailoring-billing-app), created GitHub companion files, and pushed all commits to public GitHub repo."
     },
     "phase_5": {
       "title": "Presentation and Individual Viva",
