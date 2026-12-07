@@ -1,0 +1,12 @@
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Temporary Word / OS lock files
+~$*.docx
+.DS_Store
+Thumbs.db
+
+# Course reference notebooks (excluded from project repo)
+Week_10_Cafeteria_*.ipynb
