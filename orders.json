@@ -1,0 +1,20 @@
+{
+  "T-101": {
+    "order_id": "T-101",
+    "customer_type": "VIP",
+    "items": [
+      {
+        "service": "Sleeve alteration",
+        "price": 60.0
+      },
+      {
+        "service": "Hemming & press",
+        "price": 40.0
+      }
+    ],
+    "subtotal": 100.0,
+    "discount": 10.0,
+    "vat": 4.5,
+    "final_total": 94.5
+  }
+}
