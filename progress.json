@@ -1,0 +1,65 @@
+{
+  "project_name": "Boutique Tailoring & Alteration Billing App",
+  "course": "DBTE7556 — Introduction to Python Programming",
+  "instructor": "Dr. C. Komathi Jeyakaran",
+  "assessment": "CA4 | Python Application Project and Viva Voce (20 Marks)",
+  "student_name": "Mis-ab Muhammed Unais",
+  "work_mode": "Individual",
+  "current_phase": "Phase 4 — Final Report Submission",
+  "status": "completed",
+  "last_updated": "2026-12-07T22:20:00+04:00",
+  "deliverables": {
+    "phase_1": {
+      "title": "Problem and Requirements",
+      "deadline": "2026-11-29 EOD Dubai",
+      "status": "completed",
+      "files": [
+        "Boutique_Tailoring_Requirements_Sheet.docx",
+        "BoutiqueTailoringRequirementsSheetConcisev.docx",
+        "BoutiqueTailoringRequirementsSheetConcisev.pdf"
+      ],
+      "notes": "Editable 3-page DOCX and concise 2-page PDF created with Problem Statement, Feature Plan table, Inputs & Validation, OOP Classes & Methods (TailoringOrder / VIPTailoringOrder), Gradio UI wireframe, visual flowchart with decisions/loops/try-except, and Build & Test cases."
+    },
+    "phase_2": {
+      "title": "Implementation and Testing",
+      "deadline": "2026-12-02 EOD Dubai",
+      "status": "completed",
+      "files": [
+        "tailoring_billing.py"
+      ],
+      "notes": "Simplified tailoring_billing.py to match Week_10_Cafeteria_OOP style while keeping TailoringOrder, VIPTailoringOrder, validate_price(), Markdown receipt, and interactive CLI with VIP/Standard customer type selection; verified via piped CLI run."
+    },
+    "phase_3": {
+      "title": "Gradio Application and File Storage",
+      "deadline": "2026-12-04 EOD Dubai",
+      "status": "completed",
+      "files": [
+        "tailoring_billing_gradio.ipynb",
+        "orders.json",
+        "requirements.txt"
+      ],
+      "notes": "Created tailoring_billing_gradio.ipynb with TailoringOrder, VIPTailoringOrder, Gradio Blocks UI (Customer type VIP/Standard radio, Start order, Add item, Show bill, Save order, Load order), and orders.json persistence using try/except (FileNotFoundError, json.JSONDecodeError) with no os import; verified live with Gradio 6.33.0 across full server restart."
+    },
+    "phase_4": {
+      "title": "Final Report Submission",
+      "deadline": "2026-12-07 EOD Dubai",
+      "status": "completed",
+      "files": [
+        "Boutique_Tailoring_Final_Report.docx",
+        "Boutique_Tailoring_Final_Report.pdf",
+        "README.md",
+        "test_log.md",
+        "progress_record.md",
+        "requirements.txt",
+        ".gitignore"
+      ],
+      "notes": "Synced notebook Markdown cells to match actual implementation, executed 9/9 automated tests plus piped CLI tests (test_log.md), captured real labelled Gradio screenshots (error recovery, saved T-101, and post-restart reload), built 13-page SIU-styled Final Report DOCX & PDF reflecting all Phase 1->Final changes, created GitHub companion files, and initialized 4-commit local git history."
+    },
+    "phase_5": {
+      "title": "Presentation and Individual Viva",
+      "deadline": "2026-12-09",
+      "status": "pending",
+      "files": []
+    }
+  }
+}
